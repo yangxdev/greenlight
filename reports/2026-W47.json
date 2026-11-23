@@ -1,0 +1,24 @@
+{
+  "week": "2026-W47",
+  "summary": "W47: all three live products are up (100% uptime, 14/14 probes each; latency 508, 773 and 236 ms). Traffic is measurable only for opt-out-log (#1), which has 0 visits this week and last, so archive is recommended. Web Analytics sites are still missing for #3 and #5 (open since W40), so their traffic is no data. The pipeline is idle: 0 ideas filed, 0 stuck, 3 live. Probe count keeps shrinking (14, down from 28 in W43). No token expires within 30 days (310 and 314 days left).",
+  "products": [
+    {
+      "issue": 5,
+      "verdict": "keep",
+      "reason": "Up with 100% uptime (14/14 probes, home 200, health OK, 508 ms). Its success metric is a GitHub label-timeline measure that is not in metrics.json, so it is no data. Traffic is no data (no Web Analytics site). Nothing on the board (0 approved, 0 blueprint-ok) gives the metric anything to measure.",
+      "suggestion": "Add a Cloudflare Web Analytics site and set CF_BEACON_TOKEN on the repo, or map it in observer/config.json, so traffic can be seen."
+    },
+    {
+      "issue": 3,
+      "verdict": "improve",
+      "reason": "Up with 100% uptime (14/14 probes, 773 ms). Its success metric (200 unique visits, 10 visitors on shared-estimate URLs) cannot be checked because there is no Web Analytics site. The 2-week window closed long ago with no data. The gap is fixable.",
+      "suggestion": "Create a Cloudflare Web Analytics site for agent-spend-cap and set its token as the repo's CF_BEACON_TOKEN variable, or map it in observer/config.json."
+    },
+    {
+      "issue": 1,
+      "verdict": "archive",
+      "reason": "0 visits and 0 page views this week and last, well past the 2-week mark, which meets the archive rule (under 10 visits in each of the last 2 weeks). Its own metric also says to archive below 100 visits. Uptime is 100% (14/14), so the problem is discoverability, not availability.",
+      "suggestion": "Archive it, or keep it only if you can make it findable by search without posting links, since compass rules out posting in communities. The decision is yours."
+    }
+  ]
+}
