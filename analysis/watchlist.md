@@ -62,13 +62,16 @@ signal being in the current export.
 
 ## agent-context-pack
 
-- **Best score:** 11/20 on 2026-11-12 (pain 2, competition 2, build 4, reach 3), size M
-- **Last new evidence:** 2026-11-12
+- **Best score:** 11/20 on 2026-11-12 (pain 2, competition 2, build 4, reach 3), size M. Re-scored 11/20 on 2026-11-30, unchanged
+- **Last new evidence:** 2026-11-30
 - **Problem:** People running coding agents across several clients or projects keep re-explaining the same context and
   rules, because each tool keeps its own memory.
-- **Needs:** a second independent thread, or replies where people describe this pain in their own words. A check of
-  Make0 Brain OSS, Agent Clan and axel.md for setup cost and per-client separation.
+- **Needs:** a third voice that asks specifically for cross-client or cross-tool rules (not memory for one framework),
+  ideally with replies or upvotes. A check of Make0 Brain OSS, Agent Clan and axel.md for setup cost and per-client
+  separation, and of existing AGENTS.md/CLAUDE.md sync tools. Recent launches MemoryWorks, Remora and MyClaw 3.0 are
+  teams or API products, not a file exporter.
 - **Verified evidence:**
+  - https://softwarerecs.stackexchange.com/questions/95836/how-do-i-give-my-hermes-agents-permanent-memory-institutional-knowledge-and-in (stackexchange softwarerecs, 2026-11-24, 0 / 1 answer): "I want them to remember everything I ever tell them, and I want them to develop an institutional memory comparable to that of an actual organization" (adjacent: one agent framework)
   - https://news.ycombinator.com/item?id=50403153 (hn ask_hn, 2026-11-07, 98 / 60): "The major time cost for me is to re-explaining context and past decisions, client rules, that we already do."
   - https://news.ycombinator.com/item?id=50444380 (hn ask_hn, 2026-11-10, 36 / 36): "no central notion of behaviour definitions, which causes every bug-fixing session to feel like a game of whack-a-mole" (adjacent)
 
