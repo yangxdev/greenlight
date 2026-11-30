@@ -1,0 +1,24 @@
+{
+  "week": "2026-W48",
+  "summary": "W48: all three live products are up (100% uptime, 14/14 probes each, healthy checks at report time). The pipeline is idle: 0 ideas filed, 3 live, 0 stuck. Traffic data is missing for #5 and #3 because they have no Web Analytics site, a gap open since W40. opt-out-log (#1) has 0 visits this week and last, which meets the archive rule. Both tokens are fine (303 and 307 days left).",
+  "products": [
+    {
+      "issue": 5,
+      "verdict": "keep",
+      "reason": "Up with 100% uptime (14/14 probes), home 200, latency 315 ms. Its success metric (labels added via the dashboard) is not in metrics.json, so there is no data. Traffic is also no data (no Web Analytics site). Board shows 0 approved and 0 blueprint-ok, so nothing to measure.",
+      "suggestion": "Optionally add a Cloudflare Web Analytics site and set CF_BEACON_TOKEN on the repo so traffic can be seen."
+    },
+    {
+      "issue": 3,
+      "verdict": "improve",
+      "reason": "Up at 100% (14/14 probes), but its success metric (200 unique visits, 10 visitors on shared-estimate URLs) cannot be checked: no Web Analytics site exists and the 2-week window has closed with no data.",
+      "suggestion": "Create a Cloudflare Web Analytics site for agent-spend-cap and set the repo's CF_BEACON_TOKEN variable (or map it in observer/config.json)."
+    },
+    {
+      "issue": 1,
+      "verdict": "archive",
+      "reason": "0 visits and 0 page views this week and last, well past 2 weeks since liveSince (2026-10-02). That meets the archive rule, and its own metric says to archive below 100 visits. Uptime is 100%, so the cause is discoverability, not downtime.",
+      "suggestion": "Archive it, or keep it only if you can make it findable by search without posting links. The call is the owner's."
+    }
+  ]
+}
