@@ -27,14 +27,15 @@ signal being in the current export.
 
 ## diff-triage
 
-- **Best score:** 13/20 on 2026-10-05 (pain 3, competition 2, MVP 4, reach 4). Re-scored 10/20 on 2026-11-16 (pain 2, competition 2, build 3, reach 3): only the 2026-10-02 thread is still recent, size M
-- **Last new evidence:** 2026-10-05
+- **Best score:** 13/20 on 2026-10-05 (pain 3, competition 2, MVP 4, reach 4). Re-scored 10/20 on 2026-11-16 and again 10/20 on 2026-12-07 (pain 2, competition 2, build 3, reach 3): only the 2026-12-06 thread is recent, size M
+- **Last new evidence:** 2026-12-07
 - **Problem:** Reviewers get AI-generated pull requests far larger than they can read and no longer understand what
   changed.
 - **Needs:** someone asking for a way to triage or order a large diff, or saying existing review tools fail at it;
   a check of established tools (GitHub PR view, AI review bots, diff viewers). The competition file only covers
   recent launches, and its one match is Reviu, a full review workspace.
 - **Verified evidence:**
+  - https://news.ycombinator.com/item?id=50780860 (hn ask_hn, 2026-12-06, 18 / 21): "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore!" (a general question about the PR concept, not a request for a tool)
   - https://lobste.rs/s/7tpc5q/surviving_code_reviews_era_ai (rss, Lobsters Ask, 2026-09-04): "every PR that comes
     my way for review is on average ~6k lines of diff"
   - https://news.ycombinator.com/item?id=49622554 (hn ask_hn, 2026-09-09, 62 / 53): "I have no clue how the new code
@@ -126,3 +127,16 @@ signal being in the current export.
 - **Verified evidence:**
   - https://bsky.app/profile/did:plc:iqkryxces53twi3vnge6eqw3/post/3mzirk6w3jk2g (bluesky search, 2026-11-04, 19
     likes / 5 replies): "I find most media players aren't great for that second part"
+
+## sale-revert
+
+- **Best score:** 11/20 on 2026-12-07 (pain 2, competition 2, build 4, reach 3), size S
+- **Last new evidence:** 2026-12-07
+- **Problem:** Shopify merchants who ran a sale by moving the regular price into "Compare-at price" have no quick,
+  safe way to move it back, and fear breaking the catalogue with an export and re-import.
+- **Needs:** a second independent merchant asking for a bulk compare-at/price swap (Shopify Community, r/shopify),
+  ideally saying the bulk editor or apps failed them. A check of whether the Shopify bulk editor can copy one column
+  to another, and of free apps (Matrixify, bulk price editors).
+- **Verified evidence:**
+  - https://community.shopify.com/t/how-to-move-compare-at-price-into-regular-price/725650 (discourse shopify,
+    2026-11-30, 33 / 12): "now I'm asking whether there's a quick way to move those Compare-At prices BACK into regular?"
