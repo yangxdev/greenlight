@@ -1,0 +1,24 @@
+{
+  "week": "2026-W50",
+  "summary": "W50 (2026-12-07 to 2026-12-14): all three live products were up, with 100% probe uptime (10/10 each) and healthy checks at report time. The board was idle: 0 ideas filed, 3 live, 0 stuck. opt-out-log has 0 visits this week and last, so it meets the archive rule. Traffic is still unmeasured for agent-spend-cap and greenlight-status because neither has a Web Analytics site. Tokens are fine (288 and 293 days left).",
+  "products": [
+    {
+      "issue": 5,
+      "verdict": "keep",
+      "reason": "Up with 100% uptime (10/10 probes), home 200, health OK, latency 124 ms. No Web Analytics site, so traffic is no data. Its label-based metric isn't in metrics.json, and board.counts shows 0 approved and 0 blueprint-ok, so there is nothing to measure.",
+      "suggestion": "Add a Cloudflare Web Analytics site and set CF_BEACON_TOKEN on the repo if you want traffic data for the dashboard."
+    },
+    {
+      "issue": 3,
+      "verdict": "improve",
+      "reason": "Up with 100% uptime (10/10 probes), latency 243 ms. Its success metric (200 unique visits, 10 distinct visitors on shared-estimate URLs) can't be checked because there is no Web Analytics site. The 2-week window has long closed with no data.",
+      "suggestion": "Create a Cloudflare Web Analytics site for agent-spend-cap and set the repo's CF_BEACON_TOKEN variable (or map it in observer/config.json). Also drop the post-on-HN/GitHub metric, which conflicts with compass."
+    },
+    {
+      "issue": 1,
+      "verdict": "archive",
+      "reason": "0 visits and 0 page views this week and last. It has been live since 2026-10-02, well past 2 weeks, so it meets the archive rule (under 10 visits in each of the last 2 weeks). It is well under its own 100-visit threshold. Uptime is 100% (10/10 probes), so the zero is a discoverability gap, not downtime.",
+      "suggestion": "Owner to confirm archiving. Keep it only if you can make it findable by search without posting links."
+    }
+  ]
+}
